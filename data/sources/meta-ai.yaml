@@ -9,6 +9,11 @@ sources:
     url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/meta
     parser: domain-list-community
     followIncludes: false
+  - name: v2fly-meta-ai
+    type: remote-text
+    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/meta-ai
+    parser: domain-list-community
+    followIncludes: false
 groups:
   - name: Core
     include:
