@@ -315,6 +315,7 @@ HOST,labstailwind.pa.googleapis.com,all
 HOST,notebooklm-pa.googleapis.com,all
 HOST,notebooklm.googleapis.com,all
 HOST,robinfrontend-pa.googleapis.com,all
+HOST,stitch.googleapis.com,all
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,all
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,all
 HOST-SUFFIX,ai.dev,all
@@ -334,6 +335,7 @@ HOST-SUFFIX,notebook.google.com,all
 HOST-SUFFIX,opal.google,all
 HOST-SUFFIX,opal.google.com,all
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,all
+HOST-SUFFIX,stitch.google.com,all
 HOST-SUFFIX,stitch.withgoogle.com,all
 
 # Grammarly / Core

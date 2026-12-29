@@ -62,6 +62,7 @@ groups:
         - notebooklm-pa.googleapis.com
         - notebooklm.googleapis.com
         - robinfrontend-pa.googleapis.com
+        - stitch.googleapis.com
         - webchannel-alkalimakersuite-pa.clients.google.com
         - webchannel-alkalimakersuite-pa.clients6.google.com
       domainSuffix:
@@ -82,4 +83,5 @@ groups:
         - opal.google
         - opal.google.com
         - proactivebackend-pa.googleapis.com
+        - stitch.google.com
         - stitch.withgoogle.com

@@ -242,6 +242,7 @@ HOST,labstailwind.pa.googleapis.com,coding
 HOST,notebooklm-pa.googleapis.com,coding
 HOST,notebooklm.googleapis.com,coding
 HOST,robinfrontend-pa.googleapis.com,coding
+HOST,stitch.googleapis.com,coding
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,coding
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,coding
 HOST-SUFFIX,ai.dev,coding
@@ -261,6 +262,7 @@ HOST-SUFFIX,notebook.google.com,coding
 HOST-SUFFIX,opal.google,coding
 HOST-SUFFIX,opal.google.com,coding
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,coding
+HOST-SUFFIX,stitch.google.com,coding
 HOST-SUFFIX,stitch.withgoogle.com,coding
 
 # JetBrains AI / Core

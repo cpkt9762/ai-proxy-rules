@@ -45,6 +45,7 @@
         "robinfrontend-pa.googleapis.com",
         "servd-anthropic-website.b-cdn.net",
         "static.cloudflareinsights.com",
+        "stitch.googleapis.com",
         "storage.googleapis.com",
         "webchannel-alkalimakersuite-pa.clients.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com"
@@ -165,6 +166,7 @@
         "sillylittleguy.org",
         "sora.com",
         "statsigapi.net",
+        "stitch.google.com",
         "stitch.withgoogle.com",
         "stripe.com",
         "together.ai",
